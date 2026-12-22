@@ -2055,6 +2055,79 @@
         "mcp"
       ],
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "fetchdelta",
+      "name": "FetchDelta",
+      "tagline": "GPU rental costs, hourly weather forecasts, public page changes and x402 market data",
+      "description": "Compare GPU workloads and weekly rates, find weather windows, read static pages, check agent directory records or compare x402 services. Use the free previews first to check coverage and pin the edition or content hash. Each paid call is priced in USDC on Base.",
+      "author": "FetchDelta",
+      "github": "https://github.com/henrihallik/fetchdelta-client",
+      "endpoint": "https://fetchdelta.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": ["base"],
+      "payTo": {
+        "base": "0x788aa4A08da3025c5b5a68BE80752CA244E73158"
+      },
+      "tools": [
+        {
+          "name": "gpu_prices",
+          "description": "Compare GPU rental prices by model, count, hours and single-node placement. Reports whole billed units, not availability or reservations. Check preview_gpu first.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "gpu_series",
+          "description": "Get weekly GPU price history for one model family as JSON, including spot discounts and reservation comparisons where available.",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "weather",
+          "description": "Get a 48-hour weather forecast and seven daily summaries by city, coordinates or station. Check forecast windows for wind, temperature and rain. Not observations.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "resolve",
+          "description": "Convert one public web page to Markdown and extract HTML tables, with a signed response hash. Static pages only. Use preview_page first.",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "diff",
+          "description": "Compare one public page to the last shared snapshot. The first call sets a baseline. Use sinceSha256 to require a change from a known baseline.",
+          "priceUsdt": 0.004
+        },
+        {
+          "name": "pricing_snapshot",
+          "description": "Extract price mentions and table evidence from one to five public pricing pages. Check the sample and evidence hash for each page first.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "x402_scout",
+          "description": "Compare category benchmarks and up to ten x402 services, or inspect a listed seller's Base USDC activity. Transfers are not verified sales.",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "x402_market",
+          "description": "Rank qualifying x402 services by market activity, with category price ranges and payer concentration. Check the date and coverage in preview_market.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "data_qa",
+          "description": "Compare one public agent directory record to its A2A and MCP cards. Reports differences, unknowns and evidence, not identity or uptime. Check coverage in preview_data_qa.",
+          "priceUsdt": 0.1
+        }
+      ],
+      "tags": [
+        "gpu",
+        "weather",
+        "markdown",
+        "pricing",
+        "monitoring",
+        "agent-cards",
+        "x402",
+        "data"
+      ],
+      "addedAt": "2026-12-22"
     }
   ]
 }
